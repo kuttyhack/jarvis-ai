@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="acc_desc">Lets JARVIS read the screen, tap, scroll, swipe, type text and flip settings switches when you ask by voice.</string>
+</resources>
